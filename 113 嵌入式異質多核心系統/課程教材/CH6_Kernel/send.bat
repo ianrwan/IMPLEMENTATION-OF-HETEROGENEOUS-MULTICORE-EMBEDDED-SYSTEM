@@ -1,0 +1,1 @@
+scp ./rootfs.tar.gz ianrwan@192.168.142.130:~/kernel_lab

@@ -1,0 +1,11 @@
+良:Boot loader、Embedded system、LinuxBackground、LinuxCommand
+
+丞:FileSystem、DeviceDriver
+
+倫:Kernel、Toolchain
+
+作業系統改Ubuntu 20、22板上課，用虛擬機(VMWare)做
+
+Embedded System 和 Linux Background 課程看能不能合併
+
+Kernel課程合併
